@@ -1,0 +1,6 @@
+# Cloudflare Pages cache rules. The catalog changes when templates are added; template files never change
+# (new drawings get new numbers), so they can be cached for a year.
+/catalog.json
+  Cache-Control: public, max-age=300
+/templates/*
+  Cache-Control: public, max-age=31536000, immutable
