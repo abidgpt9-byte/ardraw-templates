@@ -1,7 +1,7 @@
 """
 Cuts an AI line-art sheet (black lines on a plain white background, even grid) into tracing templates.
 
-  python -I cut_sheet.py <sheet image> <out dir> [COLSxROWS]
+  python cut_sheet.py <sheet image> <out dir> [COLSxROWS]
 
 For each cell:
 1. Grey level becomes ink: white paper turns fully transparent, black lines fully opaque, anti-aliased

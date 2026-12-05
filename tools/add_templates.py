@@ -1,7 +1,7 @@
 """
 Adds the templates cut by cut_sheet.py to a category in catalog.json.
 
-  python -I add_templates.py <repo> <cut dir> <category id> "<Category name>" [position]
+  python add_templates.py <repo> <cut dir> <category id> "<Category name>" [position or -] [easy|medium|detailed]
 
 - Files go to templates/<category id>/<category id>-NNN.webp (+ _thumb.webp), numbered after the
   templates already in that category, so new sheets add to a category instead of replacing it.
