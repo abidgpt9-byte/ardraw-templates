@@ -6,8 +6,8 @@ Adds the templates cut by cut_sheet.py to a category in catalog.json.
 - Files go to templates/<category id>/<category id>-NNN.webp (+ _thumb.webp), numbered after the
   templates already in that category, so new sheets add to a category instead of replacing it.
 - A new category is inserted at [position] (default: last). An existing category keeps its place.
-- Difficulty is estimated from how much of the drawing is ink (easy / medium / detailed); edit
-  catalog.json by hand if a drawing is rated wrongly.
+- Difficulty: give it for the whole sheet as the last argument (the prompt decides it), or leave it out
+  to estimate from ink coverage, which is rough (simple bold drawings measure 0.11-0.18). Check it.
 """
 import json
 import os
@@ -27,12 +27,14 @@ def difficulty(path):
                        else (round(256 * img.width / img.height), 256))
     hist = small.histogram()
     ink = sum(hist[128:]) / max(1, sum(hist))
-    return 'easy' if ink < 0.06 else 'medium' if ink < 0.12 else 'detailed'
+    return 'easy' if ink < 0.20 else 'medium' if ink < 0.30 else 'detailed'
 
 
 def main():
     repo, src, cat_id, cat_name = sys.argv[1:5]
-    position = int(sys.argv[5]) if len(sys.argv) > 5 else None
+    position = int(sys.argv[5]) if len(sys.argv) > 5 and sys.argv[5] != '-' else None
+    forced = sys.argv[6] if len(sys.argv) > 6 else None
+    assert forced in (None, 'easy', 'medium', 'detailed'), forced
     files = sorted(f for f in os.listdir(src) if f.endswith('.webp') and not f.endswith('_thumb.webp'))
     assert files, 'no templates in ' + src
 
@@ -64,7 +66,7 @@ def main():
             'thumb': f'templates/{cat_id}/{tid}_thumb.webp',
             'width': w,
             'height': h,
-            'difficulty': difficulty(image),
+            'difficulty': forced or difficulty(image),
             'added': date.today().isoformat(),
         })
 

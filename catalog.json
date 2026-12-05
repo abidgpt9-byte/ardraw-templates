@@ -14,7 +14,7 @@
           "thumb": "templates/cute-animals/cute-animals-001_thumb.webp",
           "width": 1344,
           "height": 1536,
-          "difficulty": "detailed",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -23,7 +23,7 @@
           "thumb": "templates/cute-animals/cute-animals-002_thumb.webp",
           "width": 1437,
           "height": 1536,
-          "difficulty": "detailed",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -32,7 +32,7 @@
           "thumb": "templates/cute-animals/cute-animals-003_thumb.webp",
           "width": 1068,
           "height": 1536,
-          "difficulty": "detailed",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -41,7 +41,7 @@
           "thumb": "templates/cute-animals/cute-animals-004_thumb.webp",
           "width": 1271,
           "height": 1536,
-          "difficulty": "detailed",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -50,7 +50,7 @@
           "thumb": "templates/cute-animals/cute-animals-005_thumb.webp",
           "width": 1536,
           "height": 1279,
-          "difficulty": "medium",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -59,7 +59,7 @@
           "thumb": "templates/cute-animals/cute-animals-006_thumb.webp",
           "width": 1536,
           "height": 1532,
-          "difficulty": "detailed",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -68,7 +68,7 @@
           "thumb": "templates/cute-animals/cute-animals-007_thumb.webp",
           "width": 1292,
           "height": 1536,
-          "difficulty": "medium",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -77,7 +77,7 @@
           "thumb": "templates/cute-animals/cute-animals-008_thumb.webp",
           "width": 1496,
           "height": 1536,
-          "difficulty": "detailed",
+          "difficulty": "easy",
           "added": "2026-12-05"
         },
         {
@@ -86,7 +86,7 @@
           "thumb": "templates/cute-animals/cute-animals-009_thumb.webp",
           "width": 1536,
           "height": 1472,
-          "difficulty": "medium",
+          "difficulty": "easy",
           "added": "2026-12-05"
         }
       ]

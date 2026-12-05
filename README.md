@@ -19,7 +19,7 @@ Needs Python 3 with Pillow (`pip install Pillow`).
    `python tools/cut_sheet.py sheet.png out/ 3x3`
 2. Look at every drawing in `out/` before adding it.
 3. Add them to a category (new drawings are numbered after the existing ones):
-   `python tools/add_templates.py . out/ cute-animals "Cute animals"`
+   `python tools/add_templates.py . out/ cute-animals "Cute animals" - easy` (`-` keeps the category where it is; the last argument sets the difficulty for the whole sheet)
 4. Commit and push. Cloudflare Pages redeploys in about a minute.
 
 ## catalog.json format
