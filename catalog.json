@@ -91,5 +91,24 @@
         }
       ]
     }
+  ],
+  "journey": [
+    {
+      "id": "forest-friends",
+      "title": {
+        "en": "Forest friends"
+      },
+      "stages": [
+        "cute-animals-001",
+        "cute-animals-002",
+        "cute-animals-003",
+        "cute-animals-004",
+        "cute-animals-006",
+        "cute-animals-007",
+        "cute-animals-008",
+        "cute-animals-009",
+        "cute-animals-005"
+      ]
+    }
   ]
 }

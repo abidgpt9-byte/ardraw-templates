@@ -9,6 +9,7 @@ inside the app; do not redistribute them as your own collection.
 - Catalog: `catalog.json` (the app reads this first)
 - Drawings: `templates/<category>/<category>-NNN.webp` — dark lines on a transparent background, longer side 1536 px,
   lossless WebP; `…_thumb.webp` is a 256 × 256 thumbnail on white.
+- `journey` in `catalog.json`: Drawing Journey chapters (ordered template ids, last = finale), managed with `tools/set_chapter.py`. Never reorder or remove stages of a published chapter.
 - `_headers`: cache rules for Cloudflare Pages. `.nojekyll`: serve files as they are on GitHub Pages.
 
 ## Adding drawings
