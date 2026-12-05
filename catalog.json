@@ -1,5 +1,95 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "categories": []
+  "categories": [
+    {
+      "id": "cute-animals",
+      "name": {
+        "en": "Cute animals"
+      },
+      "templates": [
+        {
+          "id": "cute-animals-001",
+          "image": "templates/cute-animals/cute-animals-001.webp",
+          "thumb": "templates/cute-animals/cute-animals-001_thumb.webp",
+          "width": 1344,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-002",
+          "image": "templates/cute-animals/cute-animals-002.webp",
+          "thumb": "templates/cute-animals/cute-animals-002_thumb.webp",
+          "width": 1437,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-003",
+          "image": "templates/cute-animals/cute-animals-003.webp",
+          "thumb": "templates/cute-animals/cute-animals-003_thumb.webp",
+          "width": 1068,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-004",
+          "image": "templates/cute-animals/cute-animals-004.webp",
+          "thumb": "templates/cute-animals/cute-animals-004_thumb.webp",
+          "width": 1271,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-005",
+          "image": "templates/cute-animals/cute-animals-005.webp",
+          "thumb": "templates/cute-animals/cute-animals-005_thumb.webp",
+          "width": 1536,
+          "height": 1279,
+          "difficulty": "medium",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-006",
+          "image": "templates/cute-animals/cute-animals-006.webp",
+          "thumb": "templates/cute-animals/cute-animals-006_thumb.webp",
+          "width": 1536,
+          "height": 1532,
+          "difficulty": "detailed",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-007",
+          "image": "templates/cute-animals/cute-animals-007.webp",
+          "thumb": "templates/cute-animals/cute-animals-007_thumb.webp",
+          "width": 1292,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-008",
+          "image": "templates/cute-animals/cute-animals-008.webp",
+          "thumb": "templates/cute-animals/cute-animals-008_thumb.webp",
+          "width": 1496,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-05"
+        },
+        {
+          "id": "cute-animals-009",
+          "image": "templates/cute-animals/cute-animals-009.webp",
+          "thumb": "templates/cute-animals/cute-animals-009_thumb.webp",
+          "width": 1536,
+          "height": 1472,
+          "difficulty": "medium",
+          "added": "2026-12-05"
+        }
+      ]
+    }
+  ]
 }
