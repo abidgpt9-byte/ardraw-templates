@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "categories": [
     {
       "id": "cute-animals",
@@ -90,6 +90,95 @@
           "added": "2026-12-05"
         }
       ]
+    },
+    {
+      "id": "sweet-treats",
+      "name": {
+        "en": "Sweet Treats"
+      },
+      "templates": [
+        {
+          "id": "sweet-treats-001",
+          "image": "templates/sweet-treats/sweet-treats-001.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-001_thumb.webp",
+          "width": 1536,
+          "height": 1452,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-002",
+          "image": "templates/sweet-treats/sweet-treats-002.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-002_thumb.webp",
+          "width": 1281,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-003",
+          "image": "templates/sweet-treats/sweet-treats-003.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-003_thumb.webp",
+          "width": 1152,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-004",
+          "image": "templates/sweet-treats/sweet-treats-004.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-004_thumb.webp",
+          "width": 1166,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-005",
+          "image": "templates/sweet-treats/sweet-treats-005.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-005_thumb.webp",
+          "width": 1377,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-006",
+          "image": "templates/sweet-treats/sweet-treats-006.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-006_thumb.webp",
+          "width": 1333,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-007",
+          "image": "templates/sweet-treats/sweet-treats-007.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-007_thumb.webp",
+          "width": 1228,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-008",
+          "image": "templates/sweet-treats/sweet-treats-008.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-008_thumb.webp",
+          "width": 1536,
+          "height": 1306,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "sweet-treats-009",
+          "image": "templates/sweet-treats/sweet-treats-009.webp",
+          "thumb": "templates/sweet-treats/sweet-treats-009_thumb.webp",
+          "width": 979,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        }
+      ]
     }
   ],
   "journey": [
@@ -108,6 +197,23 @@
         "cute-animals-008",
         "cute-animals-009",
         "cute-animals-005"
+      ]
+    },
+    {
+      "id": "sugar-rush",
+      "title": {
+        "en": "Sugar Rush"
+      },
+      "stages": [
+        "sweet-treats-001",
+        "sweet-treats-002",
+        "sweet-treats-003",
+        "sweet-treats-004",
+        "sweet-treats-005",
+        "sweet-treats-006",
+        "sweet-treats-007",
+        "sweet-treats-008",
+        "sweet-treats-009"
       ]
     }
   ]
