@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "categories": [
     {
       "id": "cute-animals",
@@ -268,6 +268,95 @@
           "added": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "happy-faces",
+      "name": {
+        "en": "Happy Faces"
+      },
+      "templates": [
+        {
+          "id": "happy-faces-001",
+          "image": "templates/happy-faces/happy-faces-001.webp",
+          "thumb": "templates/happy-faces/happy-faces-001_thumb.webp",
+          "width": 1536,
+          "height": 1442,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-002",
+          "image": "templates/happy-faces/happy-faces-002.webp",
+          "thumb": "templates/happy-faces/happy-faces-002_thumb.webp",
+          "width": 1447,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-003",
+          "image": "templates/happy-faces/happy-faces-003.webp",
+          "thumb": "templates/happy-faces/happy-faces-003_thumb.webp",
+          "width": 1536,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-004",
+          "image": "templates/happy-faces/happy-faces-004.webp",
+          "thumb": "templates/happy-faces/happy-faces-004_thumb.webp",
+          "width": 1479,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-005",
+          "image": "templates/happy-faces/happy-faces-005.webp",
+          "thumb": "templates/happy-faces/happy-faces-005_thumb.webp",
+          "width": 1504,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-006",
+          "image": "templates/happy-faces/happy-faces-006.webp",
+          "thumb": "templates/happy-faces/happy-faces-006_thumb.webp",
+          "width": 1437,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-007",
+          "image": "templates/happy-faces/happy-faces-007.webp",
+          "thumb": "templates/happy-faces/happy-faces-007_thumb.webp",
+          "width": 1479,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-008",
+          "image": "templates/happy-faces/happy-faces-008.webp",
+          "thumb": "templates/happy-faces/happy-faces-008_thumb.webp",
+          "width": 1454,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "happy-faces-009",
+          "image": "templates/happy-faces/happy-faces-009.webp",
+          "thumb": "templates/happy-faces/happy-faces-009_thumb.webp",
+          "width": 1426,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -320,6 +409,23 @@
         "ocean-pals-007",
         "ocean-pals-008",
         "ocean-pals-009"
+      ]
+    },
+    {
+      "id": "face-time",
+      "title": {
+        "en": "Face Time"
+      },
+      "stages": [
+        "happy-faces-001",
+        "happy-faces-002",
+        "happy-faces-003",
+        "happy-faces-004",
+        "happy-faces-005",
+        "happy-faces-006",
+        "happy-faces-007",
+        "happy-faces-008",
+        "happy-faces-009"
       ]
     }
   ]
