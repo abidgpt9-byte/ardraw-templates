@@ -357,6 +357,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "dino-world",
+      "name": {
+        "en": "Dino World"
+      },
+      "templates": [
+        {
+          "id": "dino-world-001",
+          "image": "templates/dino-world/dino-world-001.webp",
+          "thumb": "templates/dino-world/dino-world-001_thumb.webp",
+          "width": 1536,
+          "height": 1496,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-002",
+          "image": "templates/dino-world/dino-world-002.webp",
+          "thumb": "templates/dino-world/dino-world-002_thumb.webp",
+          "width": 1536,
+          "height": 1295,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-003",
+          "image": "templates/dino-world/dino-world-003.webp",
+          "thumb": "templates/dino-world/dino-world-003_thumb.webp",
+          "width": 1486,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-004",
+          "image": "templates/dino-world/dino-world-004.webp",
+          "thumb": "templates/dino-world/dino-world-004_thumb.webp",
+          "width": 1536,
+          "height": 1234,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-005",
+          "image": "templates/dino-world/dino-world-005.webp",
+          "thumb": "templates/dino-world/dino-world-005_thumb.webp",
+          "width": 1536,
+          "height": 1189,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-006",
+          "image": "templates/dino-world/dino-world-006.webp",
+          "thumb": "templates/dino-world/dino-world-006_thumb.webp",
+          "width": 1536,
+          "height": 1390,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-007",
+          "image": "templates/dino-world/dino-world-007.webp",
+          "thumb": "templates/dino-world/dino-world-007_thumb.webp",
+          "width": 1536,
+          "height": 1383,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-008",
+          "image": "templates/dino-world/dino-world-008.webp",
+          "thumb": "templates/dino-world/dino-world-008_thumb.webp",
+          "width": 1536,
+          "height": 1458,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "dino-world-009",
+          "image": "templates/dino-world/dino-world-009.webp",
+          "thumb": "templates/dino-world/dino-world-009_thumb.webp",
+          "width": 1536,
+          "height": 1444,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -426,6 +515,23 @@
         "happy-faces-007",
         "happy-faces-008",
         "happy-faces-009"
+      ]
+    },
+    {
+      "id": "dino-days",
+      "title": {
+        "en": "Dino Days"
+      },
+      "stages": [
+        "dino-world-001",
+        "dino-world-002",
+        "dino-world-003",
+        "dino-world-004",
+        "dino-world-005",
+        "dino-world-006",
+        "dino-world-007",
+        "dino-world-008",
+        "dino-world-009"
       ]
     }
   ]
