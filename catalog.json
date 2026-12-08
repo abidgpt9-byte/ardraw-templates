@@ -713,6 +713,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "city-scenes",
+      "name": {
+        "en": "City Scenes"
+      },
+      "templates": [
+        {
+          "id": "city-scenes-001",
+          "image": "templates/city-scenes/city-scenes-001.webp",
+          "thumb": "templates/city-scenes/city-scenes-001_thumb.webp",
+          "width": 1536,
+          "height": 1408,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-002",
+          "image": "templates/city-scenes/city-scenes-002.webp",
+          "thumb": "templates/city-scenes/city-scenes-002_thumb.webp",
+          "width": 1525,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-003",
+          "image": "templates/city-scenes/city-scenes-003.webp",
+          "thumb": "templates/city-scenes/city-scenes-003_thumb.webp",
+          "width": 1536,
+          "height": 1455,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-004",
+          "image": "templates/city-scenes/city-scenes-004.webp",
+          "thumb": "templates/city-scenes/city-scenes-004_thumb.webp",
+          "width": 1344,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-005",
+          "image": "templates/city-scenes/city-scenes-005.webp",
+          "thumb": "templates/city-scenes/city-scenes-005_thumb.webp",
+          "width": 1536,
+          "height": 1433,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-006",
+          "image": "templates/city-scenes/city-scenes-006.webp",
+          "thumb": "templates/city-scenes/city-scenes-006_thumb.webp",
+          "width": 1312,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-007",
+          "image": "templates/city-scenes/city-scenes-007.webp",
+          "thumb": "templates/city-scenes/city-scenes-007_thumb.webp",
+          "width": 1352,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-008",
+          "image": "templates/city-scenes/city-scenes-008.webp",
+          "thumb": "templates/city-scenes/city-scenes-008_thumb.webp",
+          "width": 1536,
+          "height": 1207,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "city-scenes-009",
+          "image": "templates/city-scenes/city-scenes-009.webp",
+          "thumb": "templates/city-scenes/city-scenes-009_thumb.webp",
+          "width": 1536,
+          "height": 1525,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -850,6 +939,23 @@
         "fantasy-007",
         "fantasy-008",
         "fantasy-009"
+      ]
+    },
+    {
+      "id": "city-life",
+      "title": {
+        "en": "City Life"
+      },
+      "stages": [
+        "city-scenes-001",
+        "city-scenes-002",
+        "city-scenes-003",
+        "city-scenes-004",
+        "city-scenes-005",
+        "city-scenes-006",
+        "city-scenes-007",
+        "city-scenes-008",
+        "city-scenes-009"
       ]
     }
   ]
