@@ -356,6 +356,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-middle",
+      "name": {
+        "en": "Middle Aged"
+      },
+      "templates": [
+        {
+          "id": "fj-middle-001",
+          "image": "templates/fj-middle/fj-middle-001.webp",
+          "thumb": "templates/fj-middle/fj-middle-001_thumb.webp",
+          "width": 1536,
+          "height": 1532,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-002",
+          "image": "templates/fj-middle/fj-middle-002.webp",
+          "thumb": "templates/fj-middle/fj-middle-002_thumb.webp",
+          "width": 1443,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-003",
+          "image": "templates/fj-middle/fj-middle-003.webp",
+          "thumb": "templates/fj-middle/fj-middle-003_thumb.webp",
+          "width": 1536,
+          "height": 1507,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-004",
+          "image": "templates/fj-middle/fj-middle-004.webp",
+          "thumb": "templates/fj-middle/fj-middle-004_thumb.webp",
+          "width": 1489,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-005",
+          "image": "templates/fj-middle/fj-middle-005.webp",
+          "thumb": "templates/fj-middle/fj-middle-005_thumb.webp",
+          "width": 1536,
+          "height": 1529,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-006",
+          "image": "templates/fj-middle/fj-middle-006.webp",
+          "thumb": "templates/fj-middle/fj-middle-006_thumb.webp",
+          "width": 1464,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-007",
+          "image": "templates/fj-middle/fj-middle-007.webp",
+          "thumb": "templates/fj-middle/fj-middle-007_thumb.webp",
+          "width": 1529,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-008",
+          "image": "templates/fj-middle/fj-middle-008.webp",
+          "thumb": "templates/fj-middle/fj-middle-008_thumb.webp",
+          "width": 1458,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-middle-009",
+          "image": "templates/fj-middle/fj-middle-009.webp",
+          "thumb": "templates/fj-middle/fj-middle-009_thumb.webp",
+          "width": 1536,
+          "height": 1529,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -425,6 +514,23 @@
         "fj-expressions-007",
         "fj-expressions-008",
         "fj-expressions-009"
+      ]
+    },
+    {
+      "id": "fj-middle-ch",
+      "title": {
+        "en": "Middle Aged"
+      },
+      "stages": [
+        "fj-middle-001",
+        "fj-middle-002",
+        "fj-middle-003",
+        "fj-middle-004",
+        "fj-middle-005",
+        "fj-middle-006",
+        "fj-middle-007",
+        "fj-middle-008",
+        "fj-middle-009"
       ]
     }
   ],
