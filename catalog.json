@@ -535,6 +535,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "vehicles",
+      "name": {
+        "en": "Vehicles"
+      },
+      "templates": [
+        {
+          "id": "vehicles-001",
+          "image": "templates/vehicles/vehicles-001.webp",
+          "thumb": "templates/vehicles/vehicles-001_thumb.webp",
+          "width": 1536,
+          "height": 1141,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-002",
+          "image": "templates/vehicles/vehicles-002.webp",
+          "thumb": "templates/vehicles/vehicles-002_thumb.webp",
+          "width": 1536,
+          "height": 1187,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-003",
+          "image": "templates/vehicles/vehicles-003.webp",
+          "thumb": "templates/vehicles/vehicles-003_thumb.webp",
+          "width": 1536,
+          "height": 1160,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-004",
+          "image": "templates/vehicles/vehicles-004.webp",
+          "thumb": "templates/vehicles/vehicles-004_thumb.webp",
+          "width": 1536,
+          "height": 1121,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-005",
+          "image": "templates/vehicles/vehicles-005.webp",
+          "thumb": "templates/vehicles/vehicles-005_thumb.webp",
+          "width": 1536,
+          "height": 1367,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-006",
+          "image": "templates/vehicles/vehicles-006.webp",
+          "thumb": "templates/vehicles/vehicles-006_thumb.webp",
+          "width": 1261,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-007",
+          "image": "templates/vehicles/vehicles-007.webp",
+          "thumb": "templates/vehicles/vehicles-007_thumb.webp",
+          "width": 1536,
+          "height": 1394,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-008",
+          "image": "templates/vehicles/vehicles-008.webp",
+          "thumb": "templates/vehicles/vehicles-008_thumb.webp",
+          "width": 1536,
+          "height": 1240,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "vehicles-009",
+          "image": "templates/vehicles/vehicles-009.webp",
+          "thumb": "templates/vehicles/vehicles-009_thumb.webp",
+          "width": 1536,
+          "height": 1249,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -638,6 +727,23 @@
         "wild-animals-007",
         "wild-animals-008",
         "wild-animals-009"
+      ]
+    },
+    {
+      "id": "on-the-move",
+      "title": {
+        "en": "On the Move"
+      },
+      "stages": [
+        "vehicles-001",
+        "vehicles-002",
+        "vehicles-003",
+        "vehicles-004",
+        "vehicles-005",
+        "vehicles-006",
+        "vehicles-007",
+        "vehicles-008",
+        "vehicles-009"
       ]
     }
   ]
