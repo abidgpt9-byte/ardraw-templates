@@ -1033,6 +1033,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-male",
+      "name": {
+        "en": "Male Adults"
+      },
+      "templates": [
+        {
+          "id": "fj-male-001",
+          "image": "templates/fj-male/fj-male-001.webp",
+          "thumb": "templates/fj-male/fj-male-001_thumb.webp",
+          "width": 1472,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-002",
+          "image": "templates/fj-male/fj-male-002.webp",
+          "thumb": "templates/fj-male/fj-male-002_thumb.webp",
+          "width": 1483,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-003",
+          "image": "templates/fj-male/fj-male-003.webp",
+          "thumb": "templates/fj-male/fj-male-003_thumb.webp",
+          "width": 1486,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-004",
+          "image": "templates/fj-male/fj-male-004.webp",
+          "thumb": "templates/fj-male/fj-male-004_thumb.webp",
+          "width": 1490,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-005",
+          "image": "templates/fj-male/fj-male-005.webp",
+          "thumb": "templates/fj-male/fj-male-005_thumb.webp",
+          "width": 1511,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-006",
+          "image": "templates/fj-male/fj-male-006.webp",
+          "thumb": "templates/fj-male/fj-male-006_thumb.webp",
+          "width": 1511,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-007",
+          "image": "templates/fj-male/fj-male-007.webp",
+          "thumb": "templates/fj-male/fj-male-007_thumb.webp",
+          "width": 1507,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-008",
+          "image": "templates/fj-male/fj-male-008.webp",
+          "thumb": "templates/fj-male/fj-male-008_thumb.webp",
+          "width": 1479,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-male-009",
+          "image": "templates/fj-male/fj-male-009.webp",
+          "thumb": "templates/fj-male/fj-male-009_thumb.webp",
+          "width": 1497,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -1227,6 +1316,23 @@
         "fj-teen-007",
         "fj-teen-008",
         "fj-teen-009"
+      ]
+    },
+    {
+      "id": "fj-male-ch",
+      "title": {
+        "en": "Male Adults"
+      },
+      "stages": [
+        "fj-male-001",
+        "fj-male-002",
+        "fj-male-003",
+        "fj-male-004",
+        "fj-male-005",
+        "fj-male-006",
+        "fj-male-007",
+        "fj-male-008",
+        "fj-male-009"
       ]
     }
   ],
