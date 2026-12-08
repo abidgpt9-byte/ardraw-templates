@@ -855,6 +855,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-beard",
+      "name": {
+        "en": "Bearded Men"
+      },
+      "templates": [
+        {
+          "id": "fj-beard-001",
+          "image": "templates/fj-beard/fj-beard-001.webp",
+          "thumb": "templates/fj-beard/fj-beard-001_thumb.webp",
+          "width": 1450,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-002",
+          "image": "templates/fj-beard/fj-beard-002.webp",
+          "thumb": "templates/fj-beard/fj-beard-002_thumb.webp",
+          "width": 1518,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-003",
+          "image": "templates/fj-beard/fj-beard-003.webp",
+          "thumb": "templates/fj-beard/fj-beard-003_thumb.webp",
+          "width": 1472,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-004",
+          "image": "templates/fj-beard/fj-beard-004.webp",
+          "thumb": "templates/fj-beard/fj-beard-004_thumb.webp",
+          "width": 1468,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-005",
+          "image": "templates/fj-beard/fj-beard-005.webp",
+          "thumb": "templates/fj-beard/fj-beard-005_thumb.webp",
+          "width": 1479,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-006",
+          "image": "templates/fj-beard/fj-beard-006.webp",
+          "thumb": "templates/fj-beard/fj-beard-006_thumb.webp",
+          "width": 1412,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-007",
+          "image": "templates/fj-beard/fj-beard-007.webp",
+          "thumb": "templates/fj-beard/fj-beard-007_thumb.webp",
+          "width": 1493,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-008",
+          "image": "templates/fj-beard/fj-beard-008.webp",
+          "thumb": "templates/fj-beard/fj-beard-008_thumb.webp",
+          "width": 1515,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-beard-009",
+          "image": "templates/fj-beard/fj-beard-009.webp",
+          "thumb": "templates/fj-beard/fj-beard-009_thumb.webp",
+          "width": 1479,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -1015,6 +1104,23 @@
         "fj-kids-007",
         "fj-kids-008",
         "fj-kids-009"
+      ]
+    },
+    {
+      "id": "fj-beard-ch",
+      "title": {
+        "en": "Bearded Men"
+      },
+      "stages": [
+        "fj-beard-001",
+        "fj-beard-002",
+        "fj-beard-003",
+        "fj-beard-004",
+        "fj-beard-005",
+        "fj-beard-006",
+        "fj-beard-007",
+        "fj-beard-008",
+        "fj-beard-009"
       ]
     }
   ],
