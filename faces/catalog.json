@@ -445,6 +445,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-elderly",
+      "name": {
+        "en": "Elderly Faces"
+      },
+      "templates": [
+        {
+          "id": "fj-elderly-001",
+          "image": "templates/fj-elderly/fj-elderly-001.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-001_thumb.webp",
+          "width": 1511,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-002",
+          "image": "templates/fj-elderly/fj-elderly-002.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-002_thumb.webp",
+          "width": 1504,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-003",
+          "image": "templates/fj-elderly/fj-elderly-003.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-003_thumb.webp",
+          "width": 1518,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-004",
+          "image": "templates/fj-elderly/fj-elderly-004.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-004_thumb.webp",
+          "width": 1518,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-005",
+          "image": "templates/fj-elderly/fj-elderly-005.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-005_thumb.webp",
+          "width": 1536,
+          "height": 1529,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-006",
+          "image": "templates/fj-elderly/fj-elderly-006.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-006_thumb.webp",
+          "width": 1536,
+          "height": 1529,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-007",
+          "image": "templates/fj-elderly/fj-elderly-007.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-007_thumb.webp",
+          "width": 1536,
+          "height": 1529,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-008",
+          "image": "templates/fj-elderly/fj-elderly-008.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-008_thumb.webp",
+          "width": 1536,
+          "height": 1490,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-elderly-009",
+          "image": "templates/fj-elderly/fj-elderly-009.webp",
+          "thumb": "templates/fj-elderly/fj-elderly-009_thumb.webp",
+          "width": 1536,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -531,6 +620,23 @@
         "fj-middle-007",
         "fj-middle-008",
         "fj-middle-009"
+      ]
+    },
+    {
+      "id": "fj-elderly-ch",
+      "title": {
+        "en": "Elderly Faces"
+      },
+      "stages": [
+        "fj-elderly-001",
+        "fj-elderly-002",
+        "fj-elderly-003",
+        "fj-elderly-004",
+        "fj-elderly-005",
+        "fj-elderly-006",
+        "fj-elderly-007",
+        "fj-elderly-008",
+        "fj-elderly-009"
       ]
     }
   ],
