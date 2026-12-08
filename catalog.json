@@ -891,6 +891,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "holidays",
+      "name": {
+        "en": "Holidays"
+      },
+      "templates": [
+        {
+          "id": "holidays-001",
+          "image": "templates/holidays/holidays-001.webp",
+          "thumb": "templates/holidays/holidays-001_thumb.webp",
+          "width": 1536,
+          "height": 1513,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-002",
+          "image": "templates/holidays/holidays-002.webp",
+          "thumb": "templates/holidays/holidays-002_thumb.webp",
+          "width": 1376,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-003",
+          "image": "templates/holidays/holidays-003.webp",
+          "thumb": "templates/holidays/holidays-003_thumb.webp",
+          "width": 1464,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-004",
+          "image": "templates/holidays/holidays-004.webp",
+          "thumb": "templates/holidays/holidays-004_thumb.webp",
+          "width": 1513,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-005",
+          "image": "templates/holidays/holidays-005.webp",
+          "thumb": "templates/holidays/holidays-005_thumb.webp",
+          "width": 1510,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-006",
+          "image": "templates/holidays/holidays-006.webp",
+          "thumb": "templates/holidays/holidays-006_thumb.webp",
+          "width": 1481,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-007",
+          "image": "templates/holidays/holidays-007.webp",
+          "thumb": "templates/holidays/holidays-007_thumb.webp",
+          "width": 1334,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-008",
+          "image": "templates/holidays/holidays-008.webp",
+          "thumb": "templates/holidays/holidays-008_thumb.webp",
+          "width": 1378,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "holidays-009",
+          "image": "templates/holidays/holidays-009.webp",
+          "thumb": "templates/holidays/holidays-009_thumb.webp",
+          "width": 1380,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -1062,6 +1151,23 @@
         "people-poses-007",
         "people-poses-008",
         "people-poses-009"
+      ]
+    },
+    {
+      "id": "celebrations",
+      "title": {
+        "en": "Celebrations"
+      },
+      "stages": [
+        "holidays-001",
+        "holidays-002",
+        "holidays-003",
+        "holidays-004",
+        "holidays-005",
+        "holidays-006",
+        "holidays-007",
+        "holidays-008",
+        "holidays-009"
       ]
     }
   ]
