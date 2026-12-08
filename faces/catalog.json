@@ -1,5 +1,84 @@
 {
   "version": 1,
-  "categories": [],
-  "journey": []
+  "categories": [
+    {
+      "id": "fj-shapes",
+      "name": {
+        "en": "Face Shapes"
+      },
+      "templates": [
+        {
+          "id": "fj-shapes-001",
+          "image": "templates/fj-shapes/fj-shapes-001.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-001_thumb.webp",
+          "width": 1389,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-002",
+          "image": "templates/fj-shapes/fj-shapes-002.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-002_thumb.webp",
+          "width": 1536,
+          "height": 1339,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-003",
+          "image": "templates/fj-shapes/fj-shapes-003.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-003_thumb.webp",
+          "width": 1536,
+          "height": 1343,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-004",
+          "image": "templates/fj-shapes/fj-shapes-004.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-004_thumb.webp",
+          "width": 787,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-005",
+          "image": "templates/fj-shapes/fj-shapes-005.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-005_thumb.webp",
+          "width": 774,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-006",
+          "image": "templates/fj-shapes/fj-shapes-006.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-006_thumb.webp",
+          "width": 816,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "id": "fj-shapes-ch",
+      "title": {
+        "en": "Face Shapes"
+      },
+      "stages": [
+        "fj-shapes-001",
+        "fj-shapes-002",
+        "fj-shapes-003",
+        "fj-shapes-004",
+        "fj-shapes-005",
+        "fj-shapes-006"
+      ]
+    }
+  ],
+  "updated": "2026-12-09"
 }
