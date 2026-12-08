@@ -944,6 +944,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-teen",
+      "name": {
+        "en": "Teen Faces"
+      },
+      "templates": [
+        {
+          "id": "fj-teen-001",
+          "image": "templates/fj-teen/fj-teen-001.webp",
+          "thumb": "templates/fj-teen/fj-teen-001_thumb.webp",
+          "width": 1410,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-002",
+          "image": "templates/fj-teen/fj-teen-002.webp",
+          "thumb": "templates/fj-teen/fj-teen-002_thumb.webp",
+          "width": 1496,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-003",
+          "image": "templates/fj-teen/fj-teen-003.webp",
+          "thumb": "templates/fj-teen/fj-teen-003_thumb.webp",
+          "width": 1346,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-004",
+          "image": "templates/fj-teen/fj-teen-004.webp",
+          "thumb": "templates/fj-teen/fj-teen-004_thumb.webp",
+          "width": 1445,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-005",
+          "image": "templates/fj-teen/fj-teen-005.webp",
+          "thumb": "templates/fj-teen/fj-teen-005_thumb.webp",
+          "width": 1289,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-006",
+          "image": "templates/fj-teen/fj-teen-006.webp",
+          "thumb": "templates/fj-teen/fj-teen-006_thumb.webp",
+          "width": 1384,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-007",
+          "image": "templates/fj-teen/fj-teen-007.webp",
+          "thumb": "templates/fj-teen/fj-teen-007_thumb.webp",
+          "width": 1482,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-008",
+          "image": "templates/fj-teen/fj-teen-008.webp",
+          "thumb": "templates/fj-teen/fj-teen-008_thumb.webp",
+          "width": 1536,
+          "height": 1508,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-teen-009",
+          "image": "templates/fj-teen/fj-teen-009.webp",
+          "thumb": "templates/fj-teen/fj-teen-009_thumb.webp",
+          "width": 1514,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -1121,6 +1210,23 @@
         "fj-beard-007",
         "fj-beard-008",
         "fj-beard-009"
+      ]
+    },
+    {
+      "id": "fj-teen-ch",
+      "title": {
+        "en": "Teen Faces"
+      },
+      "stages": [
+        "fj-teen-001",
+        "fj-teen-002",
+        "fj-teen-003",
+        "fj-teen-004",
+        "fj-teen-005",
+        "fj-teen-006",
+        "fj-teen-007",
+        "fj-teen-008",
+        "fj-teen-009"
       ]
     }
   ],
