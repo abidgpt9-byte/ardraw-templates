@@ -179,6 +179,95 @@
           "added": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "ocean-pals",
+      "name": {
+        "en": "Ocean Pals"
+      },
+      "templates": [
+        {
+          "id": "ocean-pals-001",
+          "image": "templates/ocean-pals/ocean-pals-001.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-001_thumb.webp",
+          "width": 1536,
+          "height": 1257,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-002",
+          "image": "templates/ocean-pals/ocean-pals-002.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-002_thumb.webp",
+          "width": 1536,
+          "height": 1296,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-003",
+          "image": "templates/ocean-pals/ocean-pals-003.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-003_thumb.webp",
+          "width": 1536,
+          "height": 1439,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-004",
+          "image": "templates/ocean-pals/ocean-pals-004.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-004_thumb.webp",
+          "width": 1536,
+          "height": 1452,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-005",
+          "image": "templates/ocean-pals/ocean-pals-005.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-005_thumb.webp",
+          "width": 1375,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-006",
+          "image": "templates/ocean-pals/ocean-pals-006.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-006_thumb.webp",
+          "width": 991,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-007",
+          "image": "templates/ocean-pals/ocean-pals-007.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-007_thumb.webp",
+          "width": 1536,
+          "height": 1435,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-008",
+          "image": "templates/ocean-pals/ocean-pals-008.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-008_thumb.webp",
+          "width": 1536,
+          "height": 1341,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        },
+        {
+          "id": "ocean-pals-009",
+          "image": "templates/ocean-pals/ocean-pals-009.webp",
+          "thumb": "templates/ocean-pals/ocean-pals-009_thumb.webp",
+          "width": 1536,
+          "height": 1272,
+          "difficulty": "easy",
+          "added": "2026-12-08"
+        }
+      ]
     }
   ],
   "journey": [
@@ -214,6 +303,23 @@
         "sweet-treats-007",
         "sweet-treats-008",
         "sweet-treats-009"
+      ]
+    },
+    {
+      "id": "deep-blue",
+      "title": {
+        "en": "Deep Blue"
+      },
+      "stages": [
+        "ocean-pals-001",
+        "ocean-pals-002",
+        "ocean-pals-003",
+        "ocean-pals-004",
+        "ocean-pals-005",
+        "ocean-pals-006",
+        "ocean-pals-007",
+        "ocean-pals-008",
+        "ocean-pals-009"
       ]
     }
   ]
