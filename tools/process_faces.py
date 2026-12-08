@@ -109,8 +109,8 @@ def main():
         cut_out = os.path.join(faces_dir, CUT_DIR, cat_id)
         os.makedirs(cut_out, exist_ok=True)
 
-        # Step 1: cut sheet into individual WebP files
-        run(["python", os.path.join(tools, "cut_sheet.py"), sheet, cut_out], cwd=repo)
+        # Step 1: cut sheet into 9 individual WebP files (always 3x3 grid)
+        run(["python", os.path.join(tools, "cut_sheet.py"), sheet, cut_out, "3x3"], cwd=repo)
 
         # Step 2: add to faces/catalog.json  (pass faces_dir as the "repo root" for catalog.json)
         run(["python", os.path.join(tools, "add_templates.py"),

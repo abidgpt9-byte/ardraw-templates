@@ -38,7 +38,7 @@
           "id": "fj-shapes-004",
           "image": "templates/fj-shapes/fj-shapes-004.webp",
           "thumb": "templates/fj-shapes/fj-shapes-004_thumb.webp",
-          "width": 787,
+          "width": 1458,
           "height": 1536,
           "difficulty": "easy",
           "added": "2026-12-09"
@@ -47,7 +47,7 @@
           "id": "fj-shapes-005",
           "image": "templates/fj-shapes/fj-shapes-005.webp",
           "thumb": "templates/fj-shapes/fj-shapes-005_thumb.webp",
-          "width": 774,
+          "width": 1495,
           "height": 1536,
           "difficulty": "easy",
           "added": "2026-12-09"
@@ -56,8 +56,35 @@
           "id": "fj-shapes-006",
           "image": "templates/fj-shapes/fj-shapes-006.webp",
           "thumb": "templates/fj-shapes/fj-shapes-006_thumb.webp",
-          "width": 816,
+          "width": 1377,
           "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-007",
+          "image": "templates/fj-shapes/fj-shapes-007.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-007_thumb.webp",
+          "width": 1478,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-008",
+          "image": "templates/fj-shapes/fj-shapes-008.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-008_thumb.webp",
+          "width": 1498,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-shapes-009",
+          "image": "templates/fj-shapes/fj-shapes-009.webp",
+          "thumb": "templates/fj-shapes/fj-shapes-009_thumb.webp",
+          "width": 1536,
+          "height": 1464,
           "difficulty": "easy",
           "added": "2026-12-09"
         }
@@ -76,7 +103,10 @@
         "fj-shapes-003",
         "fj-shapes-004",
         "fj-shapes-005",
-        "fj-shapes-006"
+        "fj-shapes-006",
+        "fj-shapes-007",
+        "fj-shapes-008",
+        "fj-shapes-009"
       ]
     }
   ],
