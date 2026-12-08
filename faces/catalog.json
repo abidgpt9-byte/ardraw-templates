@@ -534,6 +534,122 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-profile",
+      "name": {
+        "en": "Side Profiles"
+      },
+      "templates": [
+        {
+          "id": "fj-profile-001",
+          "image": "templates/fj-profile/fj-profile-001.webp",
+          "thumb": "templates/fj-profile/fj-profile-001_thumb.webp",
+          "width": 1233,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-002",
+          "image": "templates/fj-profile/fj-profile-002.webp",
+          "thumb": "templates/fj-profile/fj-profile-002_thumb.webp",
+          "width": 1391,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-003",
+          "image": "templates/fj-profile/fj-profile-003.webp",
+          "thumb": "templates/fj-profile/fj-profile-003_thumb.webp",
+          "width": 1166,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-004",
+          "image": "templates/fj-profile/fj-profile-004.webp",
+          "thumb": "templates/fj-profile/fj-profile-004_thumb.webp",
+          "width": 1178,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-005",
+          "image": "templates/fj-profile/fj-profile-005.webp",
+          "thumb": "templates/fj-profile/fj-profile-005_thumb.webp",
+          "width": 1204,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-006",
+          "image": "templates/fj-profile/fj-profile-006.webp",
+          "thumb": "templates/fj-profile/fj-profile-006_thumb.webp",
+          "width": 1246,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-007",
+          "image": "templates/fj-profile/fj-profile-007.webp",
+          "thumb": "templates/fj-profile/fj-profile-007_thumb.webp",
+          "width": 1267,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-008",
+          "image": "templates/fj-profile/fj-profile-008.webp",
+          "thumb": "templates/fj-profile/fj-profile-008_thumb.webp",
+          "width": 1205,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-009",
+          "image": "templates/fj-profile/fj-profile-009.webp",
+          "thumb": "templates/fj-profile/fj-profile-009_thumb.webp",
+          "width": 1218,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-010",
+          "image": "templates/fj-profile/fj-profile-010.webp",
+          "thumb": "templates/fj-profile/fj-profile-010_thumb.webp",
+          "width": 1274,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-011",
+          "image": "templates/fj-profile/fj-profile-011.webp",
+          "thumb": "templates/fj-profile/fj-profile-011_thumb.webp",
+          "width": 1273,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-profile-012",
+          "image": "templates/fj-profile/fj-profile-012.webp",
+          "thumb": "templates/fj-profile/fj-profile-012_thumb.webp",
+          "width": 1230,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -637,6 +753,26 @@
         "fj-elderly-007",
         "fj-elderly-008",
         "fj-elderly-009"
+      ]
+    },
+    {
+      "id": "fj-profile-ch",
+      "title": {
+        "en": "Side Profiles"
+      },
+      "stages": [
+        "fj-profile-001",
+        "fj-profile-002",
+        "fj-profile-003",
+        "fj-profile-004",
+        "fj-profile-005",
+        "fj-profile-006",
+        "fj-profile-007",
+        "fj-profile-008",
+        "fj-profile-009",
+        "fj-profile-010",
+        "fj-profile-011",
+        "fj-profile-012"
       ]
     }
   ],
