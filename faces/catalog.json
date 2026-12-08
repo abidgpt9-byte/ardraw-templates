@@ -267,6 +267,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-expressions",
+      "name": {
+        "en": "Expressions"
+      },
+      "templates": [
+        {
+          "id": "fj-expressions-001",
+          "image": "templates/fj-expressions/fj-expressions-001.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-001_thumb.webp",
+          "width": 1220,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-002",
+          "image": "templates/fj-expressions/fj-expressions-002.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-002_thumb.webp",
+          "width": 1313,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-003",
+          "image": "templates/fj-expressions/fj-expressions-003.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-003_thumb.webp",
+          "width": 1239,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-004",
+          "image": "templates/fj-expressions/fj-expressions-004.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-004_thumb.webp",
+          "width": 1250,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-005",
+          "image": "templates/fj-expressions/fj-expressions-005.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-005_thumb.webp",
+          "width": 1272,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-006",
+          "image": "templates/fj-expressions/fj-expressions-006.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-006_thumb.webp",
+          "width": 1342,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-007",
+          "image": "templates/fj-expressions/fj-expressions-007.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-007_thumb.webp",
+          "width": 1255,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-008",
+          "image": "templates/fj-expressions/fj-expressions-008.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-008_thumb.webp",
+          "width": 1457,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-expressions-009",
+          "image": "templates/fj-expressions/fj-expressions-009.webp",
+          "thumb": "templates/fj-expressions/fj-expressions-009_thumb.webp",
+          "width": 1453,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -319,6 +408,23 @@
         "fj-female-007",
         "fj-female-008",
         "fj-female-009"
+      ]
+    },
+    {
+      "id": "fj-expr-ch",
+      "title": {
+        "en": "Expressions"
+      },
+      "stages": [
+        "fj-expressions-001",
+        "fj-expressions-002",
+        "fj-expressions-003",
+        "fj-expressions-004",
+        "fj-expressions-005",
+        "fj-expressions-006",
+        "fj-expressions-007",
+        "fj-expressions-008",
+        "fj-expressions-009"
       ]
     }
   ],
