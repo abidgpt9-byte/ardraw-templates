@@ -980,6 +980,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "garden-life",
+      "name": {
+        "en": "Garden Life"
+      },
+      "templates": [
+        {
+          "id": "garden-life-001",
+          "image": "templates/garden-life/garden-life-001.webp",
+          "thumb": "templates/garden-life/garden-life-001_thumb.webp",
+          "width": 1381,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-002",
+          "image": "templates/garden-life/garden-life-002.webp",
+          "thumb": "templates/garden-life/garden-life-002_thumb.webp",
+          "width": 1536,
+          "height": 1391,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-003",
+          "image": "templates/garden-life/garden-life-003.webp",
+          "thumb": "templates/garden-life/garden-life-003_thumb.webp",
+          "width": 1536,
+          "height": 1440,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-004",
+          "image": "templates/garden-life/garden-life-004.webp",
+          "thumb": "templates/garden-life/garden-life-004_thumb.webp",
+          "width": 1450,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-005",
+          "image": "templates/garden-life/garden-life-005.webp",
+          "thumb": "templates/garden-life/garden-life-005_thumb.webp",
+          "width": 1274,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-006",
+          "image": "templates/garden-life/garden-life-006.webp",
+          "thumb": "templates/garden-life/garden-life-006_thumb.webp",
+          "width": 1536,
+          "height": 1297,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-007",
+          "image": "templates/garden-life/garden-life-007.webp",
+          "thumb": "templates/garden-life/garden-life-007_thumb.webp",
+          "width": 1536,
+          "height": 1431,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-008",
+          "image": "templates/garden-life/garden-life-008.webp",
+          "thumb": "templates/garden-life/garden-life-008_thumb.webp",
+          "width": 1536,
+          "height": 1380,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "garden-life-009",
+          "image": "templates/garden-life/garden-life-009.webp",
+          "thumb": "templates/garden-life/garden-life-009_thumb.webp",
+          "width": 1536,
+          "height": 1532,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -1168,6 +1257,23 @@
         "holidays-007",
         "holidays-008",
         "holidays-009"
+      ]
+    },
+    {
+      "id": "flower-garden",
+      "title": {
+        "en": "Flower Garden"
+      },
+      "stages": [
+        "garden-life-001",
+        "garden-life-002",
+        "garden-life-003",
+        "garden-life-004",
+        "garden-life-005",
+        "garden-life-006",
+        "garden-life-007",
+        "garden-life-008",
+        "garden-life-009"
       ]
     }
   ]
