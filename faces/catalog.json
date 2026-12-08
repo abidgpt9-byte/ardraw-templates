@@ -766,6 +766,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-kids",
+      "name": {
+        "en": "Kids Faces"
+      },
+      "templates": [
+        {
+          "id": "fj-kids-001",
+          "image": "templates/fj-kids/fj-kids-001.webp",
+          "thumb": "templates/fj-kids/fj-kids-001_thumb.webp",
+          "width": 1445,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-002",
+          "image": "templates/fj-kids/fj-kids-002.webp",
+          "thumb": "templates/fj-kids/fj-kids-002_thumb.webp",
+          "width": 1536,
+          "height": 1440,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-003",
+          "image": "templates/fj-kids/fj-kids-003.webp",
+          "thumb": "templates/fj-kids/fj-kids-003_thumb.webp",
+          "width": 1430,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-004",
+          "image": "templates/fj-kids/fj-kids-004.webp",
+          "thumb": "templates/fj-kids/fj-kids-004_thumb.webp",
+          "width": 1536,
+          "height": 1493,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-005",
+          "image": "templates/fj-kids/fj-kids-005.webp",
+          "thumb": "templates/fj-kids/fj-kids-005_thumb.webp",
+          "width": 1380,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-006",
+          "image": "templates/fj-kids/fj-kids-006.webp",
+          "thumb": "templates/fj-kids/fj-kids-006_thumb.webp",
+          "width": 1536,
+          "height": 1476,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-007",
+          "image": "templates/fj-kids/fj-kids-007.webp",
+          "thumb": "templates/fj-kids/fj-kids-007_thumb.webp",
+          "width": 1438,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-008",
+          "image": "templates/fj-kids/fj-kids-008.webp",
+          "thumb": "templates/fj-kids/fj-kids-008_thumb.webp",
+          "width": 1536,
+          "height": 1501,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-kids-009",
+          "image": "templates/fj-kids/fj-kids-009.webp",
+          "thumb": "templates/fj-kids/fj-kids-009_thumb.webp",
+          "width": 1396,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -909,6 +998,23 @@
         "fj-diverse-010",
         "fj-diverse-011",
         "fj-diverse-012"
+      ]
+    },
+    {
+      "id": "fj-kids-ch",
+      "title": {
+        "en": "Kids Faces"
+      },
+      "stages": [
+        "fj-kids-001",
+        "fj-kids-002",
+        "fj-kids-003",
+        "fj-kids-004",
+        "fj-kids-005",
+        "fj-kids-006",
+        "fj-kids-007",
+        "fj-kids-008",
+        "fj-kids-009"
       ]
     }
   ],
