@@ -624,6 +624,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fantasy",
+      "name": {
+        "en": "Fantasy"
+      },
+      "templates": [
+        {
+          "id": "fantasy-001",
+          "image": "templates/fantasy/fantasy-001.webp",
+          "thumb": "templates/fantasy/fantasy-001_thumb.webp",
+          "width": 1536,
+          "height": 1532,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-002",
+          "image": "templates/fantasy/fantasy-002.webp",
+          "thumb": "templates/fantasy/fantasy-002_thumb.webp",
+          "width": 1536,
+          "height": 1518,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-003",
+          "image": "templates/fantasy/fantasy-003.webp",
+          "thumb": "templates/fantasy/fantasy-003_thumb.webp",
+          "width": 1536,
+          "height": 1529,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-004",
+          "image": "templates/fantasy/fantasy-004.webp",
+          "thumb": "templates/fantasy/fantasy-004_thumb.webp",
+          "width": 1484,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-005",
+          "image": "templates/fantasy/fantasy-005.webp",
+          "thumb": "templates/fantasy/fantasy-005_thumb.webp",
+          "width": 1507,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-006",
+          "image": "templates/fantasy/fantasy-006.webp",
+          "thumb": "templates/fantasy/fantasy-006_thumb.webp",
+          "width": 1536,
+          "height": 1511,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-007",
+          "image": "templates/fantasy/fantasy-007.webp",
+          "thumb": "templates/fantasy/fantasy-007_thumb.webp",
+          "width": 1495,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-008",
+          "image": "templates/fantasy/fantasy-008.webp",
+          "thumb": "templates/fantasy/fantasy-008_thumb.webp",
+          "width": 1536,
+          "height": 1497,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fantasy-009",
+          "image": "templates/fantasy/fantasy-009.webp",
+          "thumb": "templates/fantasy/fantasy-009_thumb.webp",
+          "width": 1529,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -744,6 +833,23 @@
         "vehicles-007",
         "vehicles-008",
         "vehicles-009"
+      ]
+    },
+    {
+      "id": "magic-kingdom",
+      "title": {
+        "en": "Magic Kingdom"
+      },
+      "stages": [
+        "fantasy-001",
+        "fantasy-002",
+        "fantasy-003",
+        "fantasy-004",
+        "fantasy-005",
+        "fantasy-006",
+        "fantasy-007",
+        "fantasy-008",
+        "fantasy-009"
       ]
     }
   ]
