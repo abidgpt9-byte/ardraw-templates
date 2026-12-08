@@ -89,6 +89,184 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-baby",
+      "name": {
+        "en": "Baby Faces"
+      },
+      "templates": [
+        {
+          "id": "fj-baby-001",
+          "image": "templates/fj-baby/fj-baby-001.webp",
+          "thumb": "templates/fj-baby/fj-baby-001_thumb.webp",
+          "width": 1536,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-002",
+          "image": "templates/fj-baby/fj-baby-002.webp",
+          "thumb": "templates/fj-baby/fj-baby-002_thumb.webp",
+          "width": 1365,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-003",
+          "image": "templates/fj-baby/fj-baby-003.webp",
+          "thumb": "templates/fj-baby/fj-baby-003_thumb.webp",
+          "width": 1412,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-004",
+          "image": "templates/fj-baby/fj-baby-004.webp",
+          "thumb": "templates/fj-baby/fj-baby-004_thumb.webp",
+          "width": 1536,
+          "height": 1510,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-005",
+          "image": "templates/fj-baby/fj-baby-005.webp",
+          "thumb": "templates/fj-baby/fj-baby-005_thumb.webp",
+          "width": 1433,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-006",
+          "image": "templates/fj-baby/fj-baby-006.webp",
+          "thumb": "templates/fj-baby/fj-baby-006_thumb.webp",
+          "width": 1536,
+          "height": 1423,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-007",
+          "image": "templates/fj-baby/fj-baby-007.webp",
+          "thumb": "templates/fj-baby/fj-baby-007_thumb.webp",
+          "width": 1473,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-008",
+          "image": "templates/fj-baby/fj-baby-008.webp",
+          "thumb": "templates/fj-baby/fj-baby-008_thumb.webp",
+          "width": 1445,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-baby-009",
+          "image": "templates/fj-baby/fj-baby-009.webp",
+          "thumb": "templates/fj-baby/fj-baby-009_thumb.webp",
+          "width": 1518,
+          "height": 1536,
+          "difficulty": "easy",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "fj-female",
+      "name": {
+        "en": "Female Adults"
+      },
+      "templates": [
+        {
+          "id": "fj-female-001",
+          "image": "templates/fj-female/fj-female-001.webp",
+          "thumb": "templates/fj-female/fj-female-001_thumb.webp",
+          "width": 1350,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-002",
+          "image": "templates/fj-female/fj-female-002.webp",
+          "thumb": "templates/fj-female/fj-female-002_thumb.webp",
+          "width": 1383,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-003",
+          "image": "templates/fj-female/fj-female-003.webp",
+          "thumb": "templates/fj-female/fj-female-003_thumb.webp",
+          "width": 1536,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-004",
+          "image": "templates/fj-female/fj-female-004.webp",
+          "thumb": "templates/fj-female/fj-female-004_thumb.webp",
+          "width": 1393,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-005",
+          "image": "templates/fj-female/fj-female-005.webp",
+          "thumb": "templates/fj-female/fj-female-005_thumb.webp",
+          "width": 1313,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-006",
+          "image": "templates/fj-female/fj-female-006.webp",
+          "thumb": "templates/fj-female/fj-female-006_thumb.webp",
+          "width": 1464,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-007",
+          "image": "templates/fj-female/fj-female-007.webp",
+          "thumb": "templates/fj-female/fj-female-007_thumb.webp",
+          "width": 1363,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-008",
+          "image": "templates/fj-female/fj-female-008.webp",
+          "thumb": "templates/fj-female/fj-female-008_thumb.webp",
+          "width": 1522,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-female-009",
+          "image": "templates/fj-female/fj-female-009.webp",
+          "thumb": "templates/fj-female/fj-female-009_thumb.webp",
+          "width": 1419,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -107,6 +285,40 @@
         "fj-shapes-007",
         "fj-shapes-008",
         "fj-shapes-009"
+      ]
+    },
+    {
+      "id": "fj-baby-ch",
+      "title": {
+        "en": "Baby Faces"
+      },
+      "stages": [
+        "fj-baby-001",
+        "fj-baby-002",
+        "fj-baby-003",
+        "fj-baby-004",
+        "fj-baby-005",
+        "fj-baby-006",
+        "fj-baby-007",
+        "fj-baby-008",
+        "fj-baby-009"
+      ]
+    },
+    {
+      "id": "fj-female-ch",
+      "title": {
+        "en": "Female Adults"
+      },
+      "stages": [
+        "fj-female-001",
+        "fj-female-002",
+        "fj-female-003",
+        "fj-female-004",
+        "fj-female-005",
+        "fj-female-006",
+        "fj-female-007",
+        "fj-female-008",
+        "fj-female-009"
       ]
     }
   ],
