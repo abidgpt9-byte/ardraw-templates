@@ -802,6 +802,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "people-poses",
+      "name": {
+        "en": "People & Poses"
+      },
+      "templates": [
+        {
+          "id": "people-poses-001",
+          "image": "templates/people-poses/people-poses-001.webp",
+          "thumb": "templates/people-poses/people-poses-001_thumb.webp",
+          "width": 1313,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-002",
+          "image": "templates/people-poses/people-poses-002.webp",
+          "thumb": "templates/people-poses/people-poses-002_thumb.webp",
+          "width": 1518,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-003",
+          "image": "templates/people-poses/people-poses-003.webp",
+          "thumb": "templates/people-poses/people-poses-003_thumb.webp",
+          "width": 1493,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-004",
+          "image": "templates/people-poses/people-poses-004.webp",
+          "thumb": "templates/people-poses/people-poses-004_thumb.webp",
+          "width": 1536,
+          "height": 1521,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-005",
+          "image": "templates/people-poses/people-poses-005.webp",
+          "thumb": "templates/people-poses/people-poses-005_thumb.webp",
+          "width": 1430,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-006",
+          "image": "templates/people-poses/people-poses-006.webp",
+          "thumb": "templates/people-poses/people-poses-006_thumb.webp",
+          "width": 1486,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-007",
+          "image": "templates/people-poses/people-poses-007.webp",
+          "thumb": "templates/people-poses/people-poses-007_thumb.webp",
+          "width": 1231,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-008",
+          "image": "templates/people-poses/people-poses-008.webp",
+          "thumb": "templates/people-poses/people-poses-008_thumb.webp",
+          "width": 1479,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "people-poses-009",
+          "image": "templates/people-poses/people-poses-009.webp",
+          "thumb": "templates/people-poses/people-poses-009_thumb.webp",
+          "width": 1536,
+          "height": 1472,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -956,6 +1045,23 @@
         "city-scenes-007",
         "city-scenes-008",
         "city-scenes-009"
+      ]
+    },
+    {
+      "id": "human-figure",
+      "title": {
+        "en": "Human Figure"
+      },
+      "stages": [
+        "people-poses-001",
+        "people-poses-002",
+        "people-poses-003",
+        "people-poses-004",
+        "people-poses-005",
+        "people-poses-006",
+        "people-poses-007",
+        "people-poses-008",
+        "people-poses-009"
       ]
     }
   ]
