@@ -446,6 +446,95 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "wild-animals",
+      "name": {
+        "en": "Wild Animals"
+      },
+      "templates": [
+        {
+          "id": "wild-animals-001",
+          "image": "templates/wild-animals/wild-animals-001.webp",
+          "thumb": "templates/wild-animals/wild-animals-001_thumb.webp",
+          "width": 1488,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-002",
+          "image": "templates/wild-animals/wild-animals-002.webp",
+          "thumb": "templates/wild-animals/wild-animals-002_thumb.webp",
+          "width": 1536,
+          "height": 1483,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-003",
+          "image": "templates/wild-animals/wild-animals-003.webp",
+          "thumb": "templates/wild-animals/wild-animals-003_thumb.webp",
+          "width": 1447,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-004",
+          "image": "templates/wild-animals/wild-animals-004.webp",
+          "thumb": "templates/wild-animals/wild-animals-004_thumb.webp",
+          "width": 1536,
+          "height": 1514,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-005",
+          "image": "templates/wild-animals/wild-animals-005.webp",
+          "thumb": "templates/wild-animals/wild-animals-005_thumb.webp",
+          "width": 1476,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-006",
+          "image": "templates/wild-animals/wild-animals-006.webp",
+          "thumb": "templates/wild-animals/wild-animals-006_thumb.webp",
+          "width": 1384,
+          "height": 1536,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-007",
+          "image": "templates/wild-animals/wild-animals-007.webp",
+          "thumb": "templates/wild-animals/wild-animals-007_thumb.webp",
+          "width": 1536,
+          "height": 1409,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-008",
+          "image": "templates/wild-animals/wild-animals-008.webp",
+          "thumb": "templates/wild-animals/wild-animals-008_thumb.webp",
+          "width": 1536,
+          "height": 1430,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "wild-animals-009",
+          "image": "templates/wild-animals/wild-animals-009.webp",
+          "thumb": "templates/wild-animals/wild-animals-009_thumb.webp",
+          "width": 1536,
+          "height": 1507,
+          "difficulty": "medium",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -532,6 +621,23 @@
         "dino-world-007",
         "dino-world-008",
         "dino-world-009"
+      ]
+    },
+    {
+      "id": "safari",
+      "title": {
+        "en": "Safari"
+      },
+      "stages": [
+        "wild-animals-001",
+        "wild-animals-002",
+        "wild-animals-003",
+        "wild-animals-004",
+        "wild-animals-005",
+        "wild-animals-006",
+        "wild-animals-007",
+        "wild-animals-008",
+        "wild-animals-009"
       ]
     }
   ]
