@@ -650,6 +650,122 @@
           "added": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "fj-diverse",
+      "name": {
+        "en": "Diverse Faces"
+      },
+      "templates": [
+        {
+          "id": "fj-diverse-001",
+          "image": "templates/fj-diverse/fj-diverse-001.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-001_thumb.webp",
+          "width": 1215,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-002",
+          "image": "templates/fj-diverse/fj-diverse-002.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-002_thumb.webp",
+          "width": 1210,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-003",
+          "image": "templates/fj-diverse/fj-diverse-003.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-003_thumb.webp",
+          "width": 1212,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-004",
+          "image": "templates/fj-diverse/fj-diverse-004.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-004_thumb.webp",
+          "width": 1277,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-005",
+          "image": "templates/fj-diverse/fj-diverse-005.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-005_thumb.webp",
+          "width": 1209,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-006",
+          "image": "templates/fj-diverse/fj-diverse-006.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-006_thumb.webp",
+          "width": 1283,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-007",
+          "image": "templates/fj-diverse/fj-diverse-007.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-007_thumb.webp",
+          "width": 1208,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-008",
+          "image": "templates/fj-diverse/fj-diverse-008.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-008_thumb.webp",
+          "width": 1190,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-009",
+          "image": "templates/fj-diverse/fj-diverse-009.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-009_thumb.webp",
+          "width": 1243,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-010",
+          "image": "templates/fj-diverse/fj-diverse-010.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-010_thumb.webp",
+          "width": 1246,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-011",
+          "image": "templates/fj-diverse/fj-diverse-011.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-011_thumb.webp",
+          "width": 1231,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        },
+        {
+          "id": "fj-diverse-012",
+          "image": "templates/fj-diverse/fj-diverse-012.webp",
+          "thumb": "templates/fj-diverse/fj-diverse-012_thumb.webp",
+          "width": 1246,
+          "height": 1536,
+          "difficulty": "detailed",
+          "added": "2026-12-09"
+        }
+      ]
     }
   ],
   "journey": [
@@ -773,6 +889,26 @@
         "fj-profile-010",
         "fj-profile-011",
         "fj-profile-012"
+      ]
+    },
+    {
+      "id": "fj-diverse-ch",
+      "title": {
+        "en": "Diverse Faces"
+      },
+      "stages": [
+        "fj-diverse-001",
+        "fj-diverse-002",
+        "fj-diverse-003",
+        "fj-diverse-004",
+        "fj-diverse-005",
+        "fj-diverse-006",
+        "fj-diverse-007",
+        "fj-diverse-008",
+        "fj-diverse-009",
+        "fj-diverse-010",
+        "fj-diverse-011",
+        "fj-diverse-012"
       ]
     }
   ],
